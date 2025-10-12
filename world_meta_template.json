@@ -1,0 +1,78 @@
+{
+  "world_meta": {
+    "world_name": "（世界名）",
+    "alias": ["（別名・略称など）"],
+    "series": "ゲイ小説共通設計図・世界群",
+    "author": "（作者名またはハンドルネーム）",
+    "version": "2.0.0",
+    "created_at": "（作成日）",
+    "updated_at": "（最終更新日）",
+
+    "mode": {
+      "type": "neutral", 
+      "options": {
+        "neutral": {
+          "label": "一般小説モード",
+          "focus": ["社会構造", "心理描写", "制度設計"],
+          "tone": "客観的・抑制的",
+          "token_method": null,
+          "bias_profile": null
+        },
+        "erotic": {
+          "label": "官能小説モード",
+          "focus": ["羞恥", "奉仕", "肉体", "支配と服従"],
+          "tone": "感情的・内省的・身体的",
+          "token_method": "トークン挿入式官能執筆法 ver.1",
+          "bias_profile": {
+            "appearance_bias": [
+              "素朴で清潔感のある顔立ち",
+              "筋肉質だが控えめな体格",
+              "寡黙な目線・反応の薄さ"
+            ],
+            "personality_bias": [
+              "無骨・反抗的・沈黙",
+              "羞恥に強く、屈服に弱い",
+              "誇り高いが情に脆い"
+            ]
+          }
+        },
+        "mythic": {
+          "label": "象徴・宗教モード（任意）",
+          "focus": ["儀式", "救済", "象徴体系", "詩的構造"],
+          "tone": "静謐・神話的・断片的",
+          "token_method": "象徴的省略法 ver.α",
+          "bias_profile": null
+        }
+      }
+    },
+
+    "world_type": "（例：社会階層制／奉仕訓練世界／地下競技社会）",
+    "genre": ["ゲイ小説", "社会SF", "心理劇"],
+    "language": "ja",
+
+    "writing_style": {
+      "narrative_perspective": "（一人称 or 三人称）",
+      "tone": "（文体トーン：内省的／儀式的／抑制的など）"
+    },
+
+    "integration": {
+      "simulation_link": "（関連シミュレーションファイル名）",
+      "character_catalog": "（キャラクター設定ファイル名）",
+      "image_catalog": "（ビジュアル設定ファイル名）",
+      "plot_folder": "（章プロット格納フォルダ）"
+    },
+
+    "keywords": [
+      "奉仕",
+      "羞恥",
+      "肉体",
+      "階層",
+      "支配",
+      "矯正",
+      "儀式"
+    ],
+
+    "summary": "（この世界の概要を1〜3行で記述）",
+    "notes": "（補足・運用ルール・トーン指定など自由記入）"
+  }
+}
