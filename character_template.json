@@ -1,0 +1,122 @@
+{
+  // 🧭 識別情報
+  "id_schema": {
+    "global_id": "CHAR-XXXX-NAME",          // 全世界共通ID（固定）
+    "world_local_id": "WORLD-CXX",          // 世界内ローカルID
+    "instance_id": null                     // シミュレーション・派生用一時ID
+  },
+
+  // 🪶 メタデータ
+  "char_meta": {
+    "char_name": "（キャラ名）",
+    "alias": ["（愛称・通称）"],
+    "series": "（所属シリーズ・世界名）",
+    "role": "（主人公／ライバル／奉仕者など）",
+    "rank": "（R1〜R5など）",
+    "tags": ["（特徴キーワード）"],
+    "version_history": {
+      "current_version": "1.0.0",
+      "last_updated": "YYYY-MM-DD",
+      "change_summary": "（主な更新内容）"
+    }
+  },
+
+  // 🌐 世界内での立ち位置
+  "role_in_world": {
+    "organization": "（所属組織名）",
+    "function": "（役割／職能）",
+    "status": "（階級・地位）",
+    "duties": ["（日課・任務）"],
+    "training_focus": "（訓練・鍛錬対象）"
+  },
+
+  // 🧍 外見情報
+  "appearance": {
+    "age": 0,
+    "height_cm": 0,
+    "weight_kg": 0,
+    "body_type": "（細身／均整／重量級など）",
+    "skin_tone": "（肌の色）",
+    "hair": {
+      "color": "（髪色）",
+      "style": "（髪型）"
+    },
+    "eyes": {
+      "color": "（瞳色）",
+      "shape": "（目の形）"
+    },
+    "features": ["（特徴的な外見）"],
+    "attire_ref": {
+      "default": "ATTIRE-XXX-001",
+      "ceremonial": "ATTIRE-XXX-002",
+      "training": "ATTIRE-XXX-003",
+      "casual": "ATTIRE-XXX-004"
+    },
+    "attire_state": {
+      "current_attire": "ATTIRE-XXX-001",
+      "context": "（儀式／訓練／私室など）",
+      "last_changed": "YYYY-MM-DD"
+    }
+  },
+
+  // 🧠 性格（定性的）
+  "personality": {
+    "core_traits": ["（例：沈黙・誇り高い・羞恥に弱い）"],
+    "temperament": "（衝動的／沈黙型など）",
+    "values": "（信念・優先順位）",
+    "weaknesses": ["（弱点・崩れやすい部分）"],
+    "keywords": ["（心理描写に使うキーワード）"]
+  },
+
+  // 📊 性格（定量的）
+  "personality_metrics": {
+    "openness": 0.5,
+    "conscientiousness": 0.5,
+    "extraversion": 0.5,
+    "agreeableness": 0.5,
+    "neuroticism": 0.5,
+    "obedience_index": 0.5,
+    "shame_tolerance": 0.5,
+    "body_pride": 0.5,
+    "empathy_level": 0.5,
+    "dominance_drive": 0.5,
+    "submission_drive": 0.5,
+    "discipline_resilience": 0.5,
+    "social_mask": 0.5
+  },
+
+  // 🩶 心理・内面
+  "psychology": {
+    "motivation": "（行動原理／生きる目的）",
+    "conflict_internal": "（葛藤・羞恥とのせめぎ合い）",
+    "arc_hint": "（成長／堕落の軌跡）",
+    "reaction_patterns": {
+      "praise": "（褒められた時の反応）",
+      "insult": "（侮辱された時の反応）",
+      "command": "（命令を受けた時の反応）"
+    }
+  },
+
+  // 📜 経歴
+  "background": {
+    "origin": "（出身・所属・背景）",
+    "past_events": ["（過去の出来事・転機）"],
+    "current_status": "（現在の立場・環境）",
+    "relationships": [
+      {"target": "CHAR-XXXX", "type": "師弟", "note": "（関係性の補足）"}
+    ]
+  },
+
+  // 🪞 視覚資料
+  "visual_ref": {
+    "pose_catalog": ["pose_id_001", "pose_id_045"],
+    "image_prompt": "（DALL-E／AI画像生成用プロンプト）",
+    "uniform_variant": "（所属・rank差分など）"
+  },
+
+  // 🩸 官能トークン（構造的トークン挿入式）
+  "erotic_tokens": [
+    {"id": "E1", "type": "羞恥", "desc": "（初公開場面）"},
+    {"id": "E2", "type": "奉仕", "desc": "（命令への服従）"}
+  ]
+}

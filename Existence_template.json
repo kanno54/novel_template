@@ -1,0 +1,54 @@
+{
+  "Existence": {
+    "world_identity": {
+      "reality_level": "現実 / 近未来 / 架空 / メタ構造",
+      "timeline": "西暦 / 独自暦 / 無時間的構造",
+      "world_origin": "この世界が生まれた理由・成立経緯",
+      "connection_to_reality": "現実世界との関係（隠された並行社会／断絶世界／象徴的比喩など）"
+    },
+
+    "metaphysics": {
+      "core_law": "世界を支配する根本原理（例：羞恥＝秩序、奉仕＝正義）",
+      "energy_source": "社会や個人を動かす源泉（欲望／信仰／競争／恥など）",
+      "moral_axis": "善悪や価値の座標軸（例：誇り＜服従、快楽＜秩序）",
+      "spirituality": "宗教的・形而上学的背景（儀式の起源・魂の定義など）"
+    },
+
+    "existential_theme": {
+      "human_definition": "この世界で"人間"とされる存在の定義（例：奉仕体・競技者・観測者）",
+      "body_soul_relation": "肉体と精神の関係（支配／従属／一体化など）",
+      "freedom_vs_control": "自由と拘束の扱い（選択可能性・命令構造）",
+      "meaning_of_shame": "羞恥や屈辱が持つ哲学的・社会的意義"
+    },
+
+    "world_limitations": {
+      "logical_boundaries": "世界内で破れない法則・構造的限界",
+      "knowledge_barrier": "登場人物が知らされていない真実・構造上の秘匿領域",
+      "temporal_stability": "時間や反復の性質（永続・周期・記録による更新など）"
+    },
+
+    "mode_variation": {
+      "neutral": {
+        "ontological_focus": "社会制度・倫理体系・心理構造を中心に描写",
+        "truth_accessibility": "真実や構造に理性的に近づける世界",
+        "shame_definition": "羞恥は心理的現象であり、社会統制の副産物"
+      },
+      "erotic": {
+        "ontological_focus": "肉体・感情・奉仕・羞恥を通じて存在を証明する構造",
+        "truth_accessibility": "真理は快楽や恥を通して体験的に開かれる世界",
+        "shame_definition": "羞恥は秩序と個体性を結ぶ神聖な接続点"
+      },
+      "mythic": {
+        "ontological_focus": "象徴・儀式・神話的構造によって存在を循環させる",
+        "truth_accessibility": "世界そのものが神話として閉じており、理性では触れられない",
+        "shame_definition": "羞恥は神話的浄化の儀式であり、魂の更新行為"
+      }
+    },
+
+    "meta_reference": {
+      "observer_role": "この世界を観察・記録する存在（語り手・記録官・AIなど）",
+      "narrative_layer": "物語の階層構造（一次現実／記録文書／舞台演出）",
+      "self_reflexivity": "世界が自らの構造や演出性をどの程度自覚しているか（例：羞恥を制度的演出として理解）"
+    }
+  }
+}

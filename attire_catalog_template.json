@@ -1,0 +1,58 @@
+{
+  // 🧭 メタ情報
+  "attire_meta": {
+    "attire_id": "ATTIRE-XXX-001",       // 一意の衣装ID
+    "world": "（所属世界名）",            // Bulls Order / Bulls Breed など
+    "version": "1.0.0",
+    "last_updated": "YYYY-MM-DD",
+    "designer": "（設定者名）",
+    "rank_restriction": "（R1〜R5 / 制限なし）",
+    "category": "default",                // default / ceremonial / training / casual / ritual
+    "availability": "public",             // public / restricted / secret（一般・限定・儀式専用）
+    "keywords": ["（例：羞恥展示, 儀式用, 拘束具）"]
+  },
+
+  // 🩵 概要
+  "summary": {
+    "name": "（衣装の正式名）",
+    "description": "（概要説明文：使用目的、印象、意味など）",
+    "context": ["儀式", "訓練", "奉仕", "日常"]
+  },
+
+  // 🩶 デザイン仕様
+  "design": {
+    "top": "（上半身の構成。例：無し／ストラップのみ／Tシャツ）",
+    "bottom": "（下半身の構成。例：ショーツ／ハーフパンツ／長ズボン）",
+    "footwear": "（靴・ブーツ・裸足など）",
+    "accessories": [
+      "（例：首輪タグ／膝リング／手首バンドなど）"
+    ],
+    "fit": "（tight／loose／standard）",
+    "exposure_level": 0.8,                // 露出度（0〜1）
+    "texture": "（素材感：マット／光沢／メッシュなど）"
+  },
+
+  // 🩷 素材・配色
+  "materials": ["（生地素材）"],
+  "color_scheme": {
+    "primary": "#000000",
+    "secondary": "#888888",
+    "accent": "#CBBE9B"
+  },
+
+  // 🧩 世界内意味・象徴性
+  "symbolism": {
+    "cultural_note": "（その衣装が持つ社会的・宗教的意味）",
+    "rank_symbol": "（装飾・紋章・刺繍などの象徴）",
+    "humiliation_factor": 0.6,           // 羞恥要素の強さ（0〜1）
+    "authority_factor": 0.4              // 権威／威圧要素（0〜1）
+  },
+
+  // 🎨 画像生成連携（DALL-E, Stable Diffusion等）
+  "visual_ref": {
+    "image_prompt": "（AI画像生成用プロンプト）",
+    "negative_prompt": "（除外したい要素）",
+    "pose_catalog": ["pose_id_001", "pose_id_002"],
+    "lighting": "（照明条件：ハードライト／スタジオなど）"
+  }
+}
