@@ -1,0 +1,83 @@
+{
+  "template_name": "character_builder_v1",
+  "version": "1.0",
+  "description": "設定済み世界観・制度構造に適合するキャラクターを後付け構築するための統合テンプレート。C1〜C6を含む。",
+  "modules": {
+    "C1_connection_map": {
+      "purpose": "キャラクターがどの層（物理／制度／社会／心理）に接続し、どのように世界と関わるかを定義する。",
+      "fields": {
+        "character_name": "string",
+        "primary_layer": "S1〜S4",
+        "secondary_layers": ["string"],
+        "role_in_system": "string",
+        "rule_exposure": "string",
+        "symbolic_contrast": "string"
+      }
+    },
+    "C2_contrast_sheet": {
+      "purpose": "世界観の価値観とキャラクターの価値観の対立軸を設計し、物語上のテンションを生み出す。",
+      "fields": {
+        "world_value": "string",
+        "character_value": "string",
+        "tension_axis": "string",
+        "expected_conflict": "string"
+      }
+    },
+    "C3_motivation_matrix": {
+      "purpose": "キャラクターの欠損・恐怖・欲求を整理し、行動原理を定義する。",
+      "fields": {
+        "emotional_gap": "string",
+        "fear_trigger": "string",
+        "reward_trigger": "string",
+        "moral_lock": "string"
+      }
+    },
+    "C4_weakpoint_design": {
+      "purpose": "どのように恥の素材（弱点）が生成されるかを定義する。",
+      "fields": {
+        "physical_marker": "string",
+        "social_marker": "string",
+        "psychological_marker": "string",
+        "loop_trigger": "string"
+      }
+    },
+    "C5_resistance_algorithm": {
+      "purpose": "キャラクター固有の抵抗パターンと破綻条件をアルゴリズム的に記述する。",
+      "fields": {
+        "micro_resist": ["string"],
+        "macro_resist": ["string"],
+        "break_condition": "string",
+        "loop_reset_behavior": "string"
+      }
+    },
+    "C6_initial_state": {
+      "purpose": "物語開始時点の配置・関係・未解決課題を登録する。",
+      "fields": {
+        "current_layer": "S1〜S4",
+        "environment": "string",
+        "relationships": ["string"],
+        "outstanding_conflicts": ["string"],
+        "next_loop_entry": "string"
+      }
+    }
+  },
+  "integration": {
+    "input_required": [
+      "世界設定（shame_cycle_template_v1）",
+      "再駆動構造（story_advancer_v1）"
+    ],
+    "output": "character_profile_v1.json",
+    "usage": "作成したキャラクターを story_advancer_v1 の character_state に投入することで、既存設定下で物語を駆動できる。"
+  },
+  "example_flow": [
+    "① 世界構造を読み込み、どの層に位置づけるか（C1）。",
+    "② 世界とのズレ・反発軸を明確に（C2）。",
+    "③ 欠損・動機を設定し行動理由を明示（C3）。",
+    "④ 弱点がどう発生するかを構造的に定義（C4）。",
+    "⑤ 抗い方と折れる条件を記述（C5）。",
+    "⑥ 初期状態を登録し、次ループの導入位置を設定（C6）。"
+  ],
+  "safety": {
+    "note": "身体的・性的描写を含む内容は【E1〜E4】のトークンで省略。倫理的に安全な構造設計に限定して利用する。"
+  }
+}

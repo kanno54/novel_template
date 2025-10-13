@@ -1,0 +1,159 @@
+{
+  "template_name": "story_advancer_v1",
+  "version": "1.0",
+  "description": "既存設定の飽和を診断し、羞恥構造を再駆動させる4モジュール統合テンプレート。",
+  "modules": {
+    "A_situation_analyzer_v1": {
+      "purpose": "層の飽和度を分析し、未使用資産を抽出する。",
+      "input": {
+        "character_state": {
+          "name": "string",
+          "loops_done": "integer",
+          "layer_history": ["S1", "S2", "S3", "S4"],
+          "traits": ["string"],
+          "taboos": ["string"]
+        },
+        "world_state": {
+          "rules": ["string"],
+          "audiences": ["string"],
+          "tech": ["string"],
+          "open_threads": ["string"]
+        }
+      },
+      "params": {
+        "saturation_window": 3,
+        "weights": { "S1": 1.0, "S2": 1.1, "S3": 1.0, "S4": 1.3 }
+      },
+      "output": {
+        "layer_saturation": {
+          "S1": { "score": "float", "evidence": ["string"] },
+          "S2": { "score": "float", "evidence": ["string"] },
+          "S3": { "score": "float", "evidence": ["string"] },
+          "S4": { "score": "float", "evidence": ["string"] }
+        },
+        "latent_assets": {
+          "unused_rules": ["string"],
+          "unused_tech": ["string"],
+          "unused_audiences": ["string"],
+          "unused_social_links": ["string"]
+        },
+        "risk_notes": ["string"]
+      }
+    },
+    "B_trigger_finder_v1": {
+      "purpose": "未使用の資産から自然なトリガー（新展開の種）を抽出する。",
+      "input": {
+        "latent_assets": {
+          "unused_rules": [],
+          "unused_tech": [],
+          "unused_audiences": [],
+          "unused_social_links": []
+        },
+        "layer_saturation": { "S1": {}, "S2": {}, "S3": {}, "S4": {} },
+        "design_intent": {
+          "target_layer_bias": ["S3", "S1"],
+          "avoid_meaning_layer": true,
+          "tone": "緊張>滑稽",
+          "token_policy": "【E*】で省略"
+        }
+      },
+      "output": {
+        "trigger_candidates": [
+          {
+            "id": "string",
+            "layer": "string",
+            "title": "string",
+            "hook": "string",
+            "why_now": "string",
+            "risk": "string"
+          }
+        ],
+        "recommended_path": ["string"]
+      }
+    },
+    "C_resistance_builder_v1": {
+      "purpose": "登場人物の抵抗・揺らぎを新鮮にする反応設計を行う。",
+      "input": {
+        "character_state": {
+          "traits": ["string"],
+          "recent_breaks": ["string"]
+        },
+        "selected_triggers": ["string"],
+        "no_habituation_rule": true
+      },
+      "catalog": {
+        "micro_resist_patterns": [
+          { "id": "R-voice_crack", "desc": "声が上ずる／詰まる" },
+          { "id": "R-eye_dodge", "desc": "視線を逸らし戻す" },
+          { "id": "R-form_stall", "desc": "ポーズ動作がワンテンポ遅れる" }
+        ],
+        "macro_resist_patterns": [
+          { "id": "R-altruism", "desc": "他者を庇う形で自分が晒される" },
+          { "id": "R-bargain", "desc": "条件交渉（回数や範囲の限定）" }
+        ]
+      },
+      "output": {
+        "resist_design": {
+          "micros": ["string"],
+          "macro": "string",
+          "token_map": { "R-voice_crack": "【E2】" },
+          "note": ""慣れ"描写は禁止。毎回初体験のような反応を保持。"
+        }
+      }
+    },
+    "D_harvest_condenser_v1": {
+      "purpose": "羞恥反応を要約し、新たな弱点（S1素材）に再変換する。",
+      "input": {
+        "event_log": {
+          "layer": "string",
+          "trigger": "string",
+          "resists": ["string"],
+          "audience_feedback": ["string"],
+          "tokens_used": ["string"]
+        }
+      },
+      "output": {
+        "harvest_summary": "string",
+        "new_weakpoint_spec": {
+          "id": "string",
+          "layer": "S1",
+          "sensor": "string",
+          "metric": "string",
+          "note": "string"
+        }
+      }
+    }
+  },
+  "pipeline": {
+    "steps": [
+      "A_situation_analyzer_v1",
+      "B_trigger_finder_v1",
+      "C_resistance_builder_v1",
+      "D_harvest_condenser_v1"
+    ],
+    "io_contract": {
+      "input_required": ["character_state", "world_state"],
+      "outputs": [
+        "trigger_candidates",
+        "resist_design",
+        "new_weakpoint_spec",
+        "episode_blueprint"
+      ]
+    },
+    "episode_blueprint_format": {
+      "scene_beats": [
+        "SETUP（どこ・誰・何の名目）",
+        "PRESSURE（視線や可視化）",
+        "RESIST（抗い・揺れ）",
+        "BREAK（羞恥の収穫点：トークン使用可）",
+        "HOOK（新弱点や次話の種）"
+      ]
+    }
+  },
+  "usage": {
+    "link_to": "shame_cycle_template_v1",
+    "recommended_loop": "1話=1ループ構成。心理層で締めるとフェチ的張力を維持できる。",
+    "safety": "身体・官能描写は【E1〜E4】トークンで伏せる。",
+    "goal": "既存設定の飽和を検出し、新しい刺激でループを再駆動する。"
+  }
+}
